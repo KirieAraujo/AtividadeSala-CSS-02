@@ -1,2 +1,2 @@
-# AtividadeSala-CSS-02
-Atividade em sala de CSS - 02
+# AtividadeCasa-CSS-02
+Atividade para casa de CSS - 02
